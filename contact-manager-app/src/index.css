@@ -1,0 +1,78 @@
+body {
+      box-sizing: border-box;
+      background-color: #f8f9fa;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    .contact-card {
+      transition: all 0.3s ease;
+      border: 1px solid #dee2e6;
+    }
+    .contact-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    }
+    .icon-btn {
+      transition: all 0.2s ease;
+      border: none;
+      background: none;
+      padding: 8px;
+      border-radius: 6px;
+    }
+    .icon-btn:hover {
+      transform: scale(1.1);
+    }
+    .icon-btn.view:hover { background-color: rgba(13, 110, 253, 0.1); }
+    .icon-btn.edit:hover { background-color: rgba(25, 135, 84, 0.1); }
+    .icon-btn.delete:hover { background-color: rgba(220, 53, 69, 0.1); }
+
+    .search-input:focus {
+      box-shadow: 0 0 0 3px rgba(0,0,0,0.1);
+      border-color: #000;
+    }
+
+    .category-btn.active {
+      background-color: #000 !important;
+      color: #fff !important;
+      border-color: #000 !important;
+    }
+
+    .fade-in {
+      animation: fadeIn 0.5s ease-in;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .photo-upload {
+      width: 96px;
+      height: 96px;
+      border: 2px dashed #dee2e6;
+      border-radius: 50%;
+      cursor: pointer;
+      transition: border-color 0.3s ease;
+      background-size: cover;
+      background-position: center;
+    }
+    .photo-upload:hover {
+      border-color: #adb5bd;
+    }
+    .photo-upload.has-photo {
+      border-style: solid;
+    }
+    .avatar-circle {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background-color: #f8f9fa;
+    }
+    .remove-photo-btn {
+      position: absolute;
+      top: -4px;
+      right: -4px;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      font-size: 12px;
+      line-height: 1;
+    }
